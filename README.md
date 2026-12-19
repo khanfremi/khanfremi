@@ -1,10 +1,24 @@
-- 👋 Hi, I’m @khanfremi
-- 👀 I’m interested to learn new technologies 
-- 🌱 I’m currently learning Azure and Security 
-- 💞️ I’m looking to collaborate on CISCO and CompTIA
-- 📫 How to reach me khanfremi@outlook.com
+# Fazli Rahman
 
-<!---
-khanfremi/khanfremi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Network and Security Infrastructure Engineer** · Fortinet, Cisco, Juniper · Frankfurt am Main, Germany
+
+Ten years building and running networks and security for a telecom operator, payment networks, a security vendor and a data center company. I am now automating that work and extending it into Azure.
+
+## What I work with
+
+| Area | Technologies |
+| --- | --- |
+| Networking | Cisco IOS, Juniper Junos, VLANs, routing, IPsec VPN, Wi-Fi |
+| Security | FortiGate, FortiSIEM, FortiSOAR |
+| Cloud and identity | Entra ID, Conditional Access, Intune |
+| Monitoring | Zabbix, Grafana |
+| Building now in my lab | Azure hybrid networking, Terraform, Python, Ansible, Linux |
+
+## Projects
+
+| Project | What it shows | Status |
+| --- | --- | --- |
+| [Office LAN](https://github.com/khanfremi/office-lan-lab) | Three VLANs with inter-VLAN routing, DHCP and a tested config restore | Done |
+| Azure hybrid network | FortiGate to Azure over IPsec with BGP, hub and spoke | Next |
+
+Each project includes its configs, the reasons behind the design and a troubleshooting log.
