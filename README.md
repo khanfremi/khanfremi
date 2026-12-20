@@ -18,7 +18,7 @@ Ten years building and running networks and security for a telecom operator, pay
 
 | Project | What it shows | Status |
 | --- | --- | --- |
-| [Office LAN](https://github.com/khanfremi/office-lan-lab) | Three VLANs with inter-VLAN routing, DHCP and a tested config restore | Done |
+| [Office building network](https://github.com/khanfremi/office-lan-lab) | Four floors, redundant uplinks with a failover test, DHCP and port security in Packet Tracer | Done |
 | Azure hybrid network | FortiGate to Azure over IPsec with BGP, hub and spoke | Next |
 
 Each project includes its configs, the reasons behind the design and a troubleshooting log.
