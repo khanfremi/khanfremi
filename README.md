@@ -14,14 +14,17 @@ Ten years building and running networks and security for a telecom operator, pay
 | Security | FortiGate, FortiSIEM, FortiSOAR |
 | Cloud and identity | Entra ID, Conditional Access, Intune |
 | Monitoring | Zabbix, Grafana |
-| Building now in my lab | Azure hybrid networking, Terraform, Python, Ansible, Linux |
+| Building now in my lab | Ansible, Linux servers, OSPF routing, Active Directory; later FortiGate automation and Azure |
 
 ## Projects
 
 | Project | What it shows | Status |
 | --- | --- | --- |
 | [Office building network](https://github.com/khanfremi/office-lan-lab) | Four floors, redundant uplinks with a failover test, DHCP and port security in Packet Tracer | Done |
-| Azure hybrid network | FortiGate to Azure over IPsec with BGP, hub and spoke | Next |
+| [OSPF between head office and branch](https://github.com/khanfremi/office-lan-lab/tree/main/labs/WUP-L04-OSPF-Triangle) | Three Cisco routers with multi-area OSPF; traffic moved to the other path when a link was shut down | Done |
+| Server hardening with Ansible | One playbook secures new Ubuntu servers: SSH keys only, firewall, fail2ban; a second run changes nothing | In progress |
+| Active Directory domain | Windows Server 2025 with DNS, DHCP, Group Policy and Windows 11 clients | Next |
+| Azure hybrid network | FortiGate to Azure over IPsec with BGP, hub and spoke | Planned |
 
 Each project includes its configs, the reasons behind the design and a troubleshooting log.
 
