@@ -24,3 +24,5 @@ Ten years building and running networks and security for a telecom operator, pay
 | Azure hybrid network | FortiGate to Azure over IPsec with BGP, hub and spoke | Next |
 
 Each project includes its configs, the reasons behind the design and a troubleshooting log.
+
+What I'm working on and what comes next: [Home Lab Roadmap](https://github.com/users/khanfremi/projects/2)
