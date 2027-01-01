@@ -10,7 +10,7 @@ Ten years building and running networks and security for a telecom operator, pay
 
 | Area | Technologies |
 | --- | --- |
-| Networking | Cisco IOS, Juniper Junos, VLANs, routing, IPsec VPN, Wi-Fi |
+| Networking | Cisco IOS, VLANs, routing, IPsec VPN, Wi-Fi |
 | Security | FortiGate, FortiSIEM, FortiSOAR |
 | Cloud and identity | Entra ID, Conditional Access, Intune |
 | Monitoring | Zabbix, Grafana |
