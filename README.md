@@ -1,6 +1,6 @@
 # Fazli Rahman
 
-**Network and Security Infrastructure Engineer** · Fortinet, Cisco, Juniper · Frankfurt am Main, Germany
+**Network and Security Infrastructure Engineer** · Fortinet, Cisco · Frankfurt am Main, Germany
 
 Ten years building and running networks and security for a telecom operator, payment networks, a security vendor and a data center company. I am now automating that work and extending it into Azure.
 
